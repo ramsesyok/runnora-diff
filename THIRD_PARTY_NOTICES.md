@@ -8,7 +8,7 @@ For each module, the source archive below provides its exact, unmodified version
 
 | Module | Version | Source |
 |---|---|---|
-| github.com/itchyny/gojq | v0.12.20 | [source archive](https://proxy.golang.org/github.com/itchyny/gojq/@v/v0.12.20.zip) |
+| github.com/itchyny/gojq | v0.12.21 | [source archive](https://proxy.golang.org/github.com/itchyny/gojq/@v/v0.12.21.zip) |
 | github.com/itchyny/timefmt-go | v0.1.9 | [source archive](https://proxy.golang.org/github.com/itchyny/timefmt-go/@v/v0.1.9.zip) |
 | gopkg.in/yaml.v3 | v3.0.1 | [source archive](https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip) |
 
@@ -49,9 +49,9 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
 
-## github.com/itchyny/gojq@v0.12.20
+## github.com/itchyny/gojq@v0.12.21
 
-Source: https://proxy.golang.org/github.com/itchyny/gojq/@v/v0.12.20.zip
+Source: https://proxy.golang.org/github.com/itchyny/gojq/@v/v0.12.21.zip
 
 ### LICENSE
 
